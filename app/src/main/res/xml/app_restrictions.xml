@@ -148,6 +148,12 @@
 
     <!-- Web Engine -->
     <restriction
+        android:key="web_engine.load_images_automatically"
+        android:restrictionType="bool"
+        android:title="Load Images Automatically"
+        android:description="Enable or disable automatic loading of images"
+        android:defaultValue="false" />
+    <restriction
         android:key="web_engine.enable_javascript"
         android:restrictionType="bool"
         android:title="@string/web_engine_enable_javascript_title"
